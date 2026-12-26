@@ -1,0 +1,16 @@
+colorama==0.4.6
+flatbuffers==26.12.11
+imageio-ffmpeg==0.8.2
+iniconfig==2.3.1
+numpy==2.4.6
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+protobuf==7.37.1
+pygments==2.21.1
+pytest==9.2.0
+openvino==2026.5.1
+openvino-telemetry==2026.5.1
+scipy==1.17.1

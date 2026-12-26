@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.vercel
+# Raw footage: people are not blurred, so it is never shared from here
+footage/
+output/*
+!output/*.json
+# 251 MB, see README
+models/dfine_x.onnx

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two Dots, One Person</title>
+<meta name="description" content="Finds where a moved camera is by watching people walk, so the floor map is right again.">
+<meta property="og:title" content="Two Dots, One Person">
+<meta property="og:description" content="Finds where a moved camera is by watching people walk, so the floor map is right again.">
+<style>
+body{margin:0;background:#0b101b;color:#f0f4fa;font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:48px 20px 80px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 12px}h2{margin:56px 0 12px;font-size:26px}
+p{max-width:70ch;color:#c3ccdb}video,img{width:100%;height:auto;display:block;border:1px solid #243048;border-radius:10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin:36px 0}
+.facts b{display:block;font-size:36px;line-height:1.2;color:#48db97}.facts span{color:#96a3b8}
+small{color:#96a3b8}a{color:#2ec4ff}
+</style></head><body><main>
+<h1>Two dots, one person</h1>
+<p>A building shows everyone on a live floor map. Then a camera is put back in a slightly different place, and one person shows up as two dots, three metres apart. This tool fixes the map by watching people walk. No markers, no measuring, no closing the hall.</p>
+<video controls muted playsinline preload="metadata" poster="poster.jpg" src="two-dots.mp4"></video>
+<div class="facts">
+<div><b>2.9 m to 0.2 m</b><span>typical distance between the two dots, before and after</span></div>
+<div><b>0.26&deg;</b><span>error in which way the second camera points</span></div>
+<div><b>177 of 180</b><span>people on the floor had a box, counted by eye at five moments in both views</span></div>
+<div><b>75 seconds</b><span>of video was enough in every test we ran</span></div>
+</div>
+<h2>Before and after</h2><img src="floor-map.png" alt="Floor map before and after. Before, each person has two dots about three metres apart. After, the dots meet.">
+<h2>It says when it can't tell</h2>
+<p>With nobody walking there is nothing to learn from, so the tool refuses instead of guessing. It also refused in all four tests where the two videos were out of step.</p>
+<img src="cant-tell.png" alt="The same hall, empty. The tool answers: I can't tell. Too few people standing or walking in view.">
+<h2>What to know</h2>
+<p>The wrong "before" position was made up for this demo. The camera's own place came out 1.6 m off, because the tool guesses size from people's average height. One measured distance would fix that. A person's number can still change after they are hidden. The video was made after recording, not live.</p>
+<small>Footage: <a href="https://mevadata.org">MEVA dataset</a> by Kitware Inc. and IARPA, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited: boxes, maps and blur added.</small>
+</main></body></html>
